@@ -2,7 +2,7 @@
 document.getElementById('year').textContent = new Date().getFullYear();
  
 // Typing effect
-const phrases = ['Building with AI','Laravel & React','Full-Stack Systems','Remote-Ready'];
+const phrases = ['Building with AI','Laravel & React','Full-Stack Systems','LLMs, RAG & MCP','Remote-Ready'];
 let pi = 0, ci = 0, deleting = false;
 const el = document.getElementById('typed');
 function type(){
