@@ -19,6 +19,10 @@ A fast, lightweight personal portfolio showcasing my experience, technical stack
 This is the source code of my personal portfolio website, **[atif-farooq.github.io](https://atif-farooq.github.io)**. It presents who I am, where I've worked, what I build, and the roles I'm looking for.
  
 I'm a Backend & Full-Stack Engineer with **6+ years** of experience in PHP/Laravel, multi-tenant platforms, third-party integrations, and RBAC systems, now moving into **AI engineering** (LLM integration, RAG pipelines, and agentic systems).
+
+<p align="center">
+  <img src="assets/img/screenshot.png" alt="Portfolio Preview" width="800">
+</p>
  
 ## ✨ What's on the site
  
